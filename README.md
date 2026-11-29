@@ -2,21 +2,17 @@
 
 ### 👥 **Team Members**
 
-**Example:**
-
 | Name             | GitHub Handle | Contribution                                                             |
 |------------------|---------------|--------------------------------------------------------------------------|
 | Emanuel Messele   | @EmanuelMessele | Data exploration, visualization, model selection, model training          |
 | Mohammad Ikbal  | @mikbal06     | Data collection, exploratory data analysis (EDA), feature engineering, model evaluation, model selection  |
 | Linh Le     | @nhims24  | Data preprocessing, feature engineering, data validation                 |
-| Mukundan Thanigaivalen     | @      | Model selection, hyperparameter tuning, model training and optimization  |
+| Mukundan Thanigaivelan     | @Mukundan-T      | Exploratory Data Analysis (EDA), Feature engineering, Model training/selection, hyperparameter tuning, optimization  |
 | Princy Maheshwari     | @princymaheshwari  | Exploratory data analysis (EDA), Model evaluation, performance analysis |
 
 ---
 
 ## 🎯 **Project Highlights**
-
-**Example:**
 
 - Developed and compared logistic regression, Random Forest and gradient boosting to identify potentially fraudulent vehicle insurance claims.
 - Random Forest caught 40.38% of fraud while reviewing 20% of claims, about twice the fraud capture expected from random review.
@@ -27,8 +23,6 @@
 ---
 
 ## 👩🏽‍💻 **Setup and Installation**
-
-**Provide step-by-step instructions so someone else can run your code and reproduce your results. Depending on your setup, include:**
 
 1. Clone the repository and use Python 3.12, the version used to check the notebook.
 2. Install the required libraries by running this command in your terminal:
@@ -50,8 +44,6 @@ The notebook uses:
 ---
 
 ## 🏗️ **Project Overview**
-
-**Describe:**
 
 Through the Breakthrough Tech AI Program, the team was introduced to Lexis Nexis and the case of building a model to detect fraud insurance claims. From the beginning of studying foundational concepts of exploratory data analysis, to finally selecting a model that beats the naive baseline.
 
