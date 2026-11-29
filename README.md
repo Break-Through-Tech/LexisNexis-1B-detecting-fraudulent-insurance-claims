@@ -10,7 +10,7 @@
 | Mohammad Ikbal  | @mikbal06     | Data collection, exploratory data analysis (EDA), feature engineering, model evaluation, model selection  |
 | Linh Le     | @nhims24  | Data preprocessing, feature engineering, data validation                 |
 | Mukundan Thanigaivalen     | @      | Model selection, hyperparameter tuning, model training and optimization  |
-| Princy Maheshwari     | @  | Model evaluation, performance analysis, results interpretation           |
+| Princy Maheshwari     | @princymaheshwari  | Model evaluation, performance analysis, results interpretation           |
 
 ---
 
