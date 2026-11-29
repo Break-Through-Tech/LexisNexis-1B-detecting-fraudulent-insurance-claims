@@ -74,7 +74,7 @@ During exploration, we examined category distributions, claim counts and fraud r
 * Changes over time: The fraud rate declined from approximately 6.7% in 1994 to 5.2% in 1996, supporting evaluation on later claims.
 
 We encoded categorical features and scaled numerical inputs for logistic regression. All learned preprocessing used training data only. Charts and summary tables helped compare claim counts and fraud rates, with group sizes considered when interpreting results.
----
+
 
 ## 🧠 **Model Development**
 
@@ -145,12 +145,12 @@ These results have limitations: tied lookup scores affect the exact fraud count,
 
 
 
-**Example:**
+
 The team's original code is licensed under the MIT License. This license covers the team's original code only; it does not cover the dataset or third-party materials. This project uses the Vehicle Insurance Claim Fraud Detection dataset on Kaggle. Credit goes to the dataset's original creators and its Kaggle contributor. Kaggle labels the dataset CC0 (Public Domain). Its original provenance and redistribution rights should be verified separately before redistributing the data. The team's MIT License does not grant any additional rights to the dataset.
 
 ---
 
-## 📄 **References** (Optional but encouraged)
+## 📄 **References** 
 
 - [Vehicle Insurance Claim Fraud Detection dataset — Kaggle](https://www.kaggle.com/datasets/shivamb/vehicle-claim-fraud-detection)
 - [Data Dictionary](data/data_dictionary.md): Working feature definitions and decisions.
@@ -159,6 +159,6 @@ The team's original code is licensed under the MIT License. This license covers 
 
 ---
 
-## 🙏 **Acknowledgements** (Optional but encouraged)
+## 🙏 **Acknowledgements** 
 
 Thank you to Break Through Tech AI, LexisNexis, our AI Studio coach Ananya Devarakonda and our Challenge Advisor Stephanie Nhi Le for their guidance, feedback, and support throughout this project. We appreciate the opportunity to apply our skills and learn through this experience.
