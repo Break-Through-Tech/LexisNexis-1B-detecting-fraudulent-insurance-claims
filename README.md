@@ -5,8 +5,8 @@
 | Name             | GitHub Handle | Contribution                                                             |
 |------------------|---------------|--------------------------------------------------------------------------|
 | Emanuel Messele   | @EmanuelMessele | Data exploration, visualization, model selection, model training          |
-| Mohammad Ikbal  | @mikbal06     | Data collection, exploratory data analysis (EDA), feature engineering, model evaluation, model selection  |
-| Linh Le     | @nhims24  | Data preprocessing, feature engineering, data validation                 |
+| Mohammad Ikbal  | @mikbal06     | Data collection, data preprocessing, feature engineering, model training, model evaluation, model selection  |
+| Linh Le     | @nhims24  | Exploratory Data Analysis (EDA), feature engineering, data validation                 |
 | Mukundan Thanigaivelan     | @Mukundan-T      | Exploratory Data Analysis (EDA), Feature engineering, Model training/selection, hyperparameter tuning, optimization  |
 | Princy Maheshwari     | @princymaheshwari  | Exploratory data analysis (EDA), Model evaluation, performance analysis |
 
